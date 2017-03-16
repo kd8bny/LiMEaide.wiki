@@ -6,6 +6,6 @@ Table of Contents
 
 [Options](https://github.com/kd8bny/LiMEaide/wiki/Options)
 
-Running
+[Running](https://github.com/kd8bny/LiMEaide/wiki/Running)
 
-FAQ
+[FAQ](https://github.com/kd8bny/LiMEaide/wiki/FAQ)
