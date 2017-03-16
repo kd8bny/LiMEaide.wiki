@@ -4,7 +4,7 @@ Table of Contents
 
 [Installing](https://github.com/kd8bny/LiMEaide/wiki/Installing)
 
-Options
+[Options](https://github.com/kd8bny/LiMEaide/wiki/Options)
 
 Running
 
