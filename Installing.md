@@ -25,7 +25,7 @@ Dwarfdump is needed in order to build a volatility profile. Dwarfdump is used to
 
 - yum package manager
 
-'yum install python3-paramiko libdwarf-tools`
+`yum install python3-paramiko libdwarf-tools`
 
 - pacman/eopkg
 
