@@ -1,5 +1,11 @@
+Table of Contents
+
 [About](https://github.com/kd8bny/LiMEaide/wiki)
-Intsalling
+
+Installing
+
 Options
+
 Running
+
 FAQ
