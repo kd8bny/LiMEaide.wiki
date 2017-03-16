@@ -8,4 +8,6 @@ Table of Contents
 
 [Running](https://github.com/kd8bny/LiMEaide/wiki/Running)
 
+[Using in Volatility](https://github.com/kd8bny/LiMEaide/wiki/Using-in-Volatility)
+
 [FAQ](https://github.com/kd8bny/LiMEaide/wiki/FAQ)
