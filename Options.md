@@ -15,9 +15,9 @@ The general format is
 - Don't Compress
   - Do not compress RAM dump before transferring
 - Delay Pick-up
-    Execute a job to create a RAM dump on target system that you will retrieve later.
+  - Execute a job to create a RAM dump on target system that you will retrieve later.
 - Pickup
-    Pick up a job you previously ran with the --delayed-pickup switch.
+  - Pick up a job you previously ran with the --delayed-pickup switch.
 - Output
   - Change name of output file
 - Case Number
