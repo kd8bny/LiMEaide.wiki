@@ -14,14 +14,10 @@ The general format is
   - Do *NOT* run profiler and force the creation of a new module/profile for the client.
 - Don't Compress
   - Do not compress RAM dump before transferring
---delay-pickup
-    Execute a job to create a RAM dump on target system that you will retrieve later.  The stored job
-    is located in the scheduled_jobs/ dir that ends in .dat
-
--P, --pickup <path to job file .dat>
+- Delay Pick-up
+    Execute a job to create a RAM dump on target system that you will retrieve later.
+- Pickup
     Pick up a job you previously ran with the --delayed-pickup switch.
-    The file that follows this switch is located in the scheduled_jobs/ directory
-    and ends in .dat
 - Output
   - Change name of output file
 - Case Number
