@@ -32,7 +32,7 @@ Dwarfdump is needed in order to build a volatility profile. Dwarfdump is used to
 `I think you guys are smart enough to install above packages`
 
 #### LiME
-The last dependency we need is LiME. This is probably the most important as it is the LKm that does the actual dumping.
+The last dependency we need is LiME. This is probably the most important as it is the LKM that does the actual dumping.
 
 In order to use LiME you must download and mv the source into the **LiMEaide/tools** directory. Make sure the the LiME folder is named **LiME**. The full path should be as follows:
 
