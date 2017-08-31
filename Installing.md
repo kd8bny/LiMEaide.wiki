@@ -29,7 +29,7 @@ Dwarfdump is needed in order to build a volatility profile. Dwarfdump is used to
 
 - pacman/eopkg
 
-'I think you guys are smart enough to install above packages'
+`I think you guys are smart enough to install above packages`
 
 #### LiME
 The last dependency we need is LiME. This is probably the most important as it is the LKm that does the actual dumping.
