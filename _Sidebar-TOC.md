@@ -8,6 +8,10 @@ Table of Contents
 
 [Running](https://github.com/kd8bny/LiMEaide/wiki/Running)
 
+[Host Specifics](https://github.com/kd8bny/LiMEaide/wiki/Host-Specifics)
+
 [Using in Volatility](https://github.com/kd8bny/LiMEaide/wiki/Using-in-Volatility)
+
+[The Config File](https://github.com/kd8bny/LiMEaide/wiki/The-Config-File)
 
 [FAQ](https://github.com/kd8bny/LiMEaide/wiki/FAQ)
