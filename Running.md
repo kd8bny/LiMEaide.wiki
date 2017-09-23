@@ -47,5 +47,11 @@ dump.lime is in ./output/2017_09_23T12_32_33_938869/
 > Attempting to grab files for volatility profile
 > Obtaining system.map
 > Obtaining symbols
+  adding: System.map-4.12.13-1-ARCH
+  adding: 4.12.13-1-ARCH.dwarf (deflated 91%)
+Profile generation complete run 'vol.py --info | grep Linux' to see your profile
+> Cleaning up...
+> Removing LKM...standby
+> Done
 
 ```
