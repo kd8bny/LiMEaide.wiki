@@ -14,4 +14,6 @@ Table of Contents
 
 [The Config File](https://github.com/kd8bny/LiMEaide/wiki/The-Config-File)
 
+[Compiling External Modules](https://github.com/kd8bny/LiMEaide/wiki/Building-Out-of-Tree-Modules)
+
 [FAQ](https://github.com/kd8bny/LiMEaide/wiki/FAQ)
