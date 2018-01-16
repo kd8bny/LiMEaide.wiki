@@ -1,14 +1,26 @@
 # Building External Modules
-
-[OS Resources](#OS Resources)
+## Contents
+* [Intro](#Introduction)
++ [How To](#How to)
+  + [Downloading the kernel source](#Downloading the kernel source)
+  + [Choosing the correct kernel release](#Choosing the correct kernel release)
+  + [Using an old kernel config](#Using an old kernel config)
+  + [Setting the correct version](#Setting the correct version)
+  + [Prepare the source and compile](#Prepare the source and compile)
++ [OS specific resources](#OS specific resources)
+  + [CentOS](#CentOS) 
+  + [Fedora](#Fedora) 
+  + [RHEL](#RHEL) 
+  + [Ubuntu](#Ubuntu) 
 
 ## Introduction
 There may come time in life when one would find benefit in compiling kernel modules outside of the running kernel. This is known as compiling **external** or **out of tree** modules. In the case of `LiME`, compiling outside of the running kernel is a more forensically sound and secure method, as the kernel object is not compiled on the target system. Since there is no need to compile on the target systems, Admin's do not have to alter the production systems to include gcc, linux kernel headers, among other development tools. [This link](https://www.kernel.org/doc/Documentation/kbuild/modules.txt) includes the kernel documentation on how to build an external kernel module.
 
 **NOTE** This guide does not cover `cross compiling` external modules. If your architecture differs from your host machine you will need to cross compile your module. 
 
-## How to...with examples
+## How to
 The following is a step-by-step guide, using Ubuntu, in order to compile your own external module. The steps will vary from each distribution. Some distribution specifics will be covered at the end of this document. 
+
 ### Obtain the tools
 You will need the following tools
 
