@@ -1,33 +1,34 @@
 # Building External Modules
 ## Contents
-* [Intro](#Introduction)
-+ [How To](#How to)
-  + [Downloading the kernel source](#Downloading the kernel source)
-  + [Choosing the correct kernel release](#Choosing the correct kernel release)
-  + [Using an old kernel config](#Using an old kernel config)
-  + [Setting the correct version](#Setting the correct version)
-  + [Prepare the source and compile](#Prepare the source and compile)
-+ [OS specific resources](#OS specific resources)
+* [Intro](#intro)
++ [How To](#howto)
+  + [Required Tools](#tools)
+  + [Downloading the kernel source](#download)
+  + [Choosing the correct kernel release](#release)
+  + [Using an old kernel config](#config)
+  + [Setting the correct version](#versioncorrect)
+  + [Prepare the source and compile](#compile)
++ [OS specific resources](#resources)
   + [CentOS](#CentOS) 
   + [Fedora](#Fedora) 
   + [RHEL](#RHEL) 
   + [Ubuntu](#Ubuntu) 
 
-## Introduction
+## Introduction <a name="intro"/>
 There may come time in life when one would find benefit in compiling kernel modules outside of the running kernel. This is known as compiling **external** or **out of tree** modules. In the case of `LiME`, compiling outside of the running kernel is a more forensically sound and secure method, as the kernel object is not compiled on the target system. Since there is no need to compile on the target systems, Admin's do not have to alter the production systems to include gcc, linux kernel headers, among other development tools. [This link](https://www.kernel.org/doc/Documentation/kbuild/modules.txt) includes the kernel documentation on how to build an external kernel module.
 
 **NOTE** This guide does not cover `cross compiling` external modules. If your architecture differs from your host machine you will need to cross compile your module. 
 
-## How to
+## How to <a name="howto"/>
 The following is a step-by-step guide, using Ubuntu, in order to compile your own external module. The steps will vary from each distribution. Some distribution specifics will be covered at the end of this document. 
 
-### Obtain the tools
+### Required tools <a name="tools"/>
 You will need the following tools
 
 - git
 - build-essential package **OS specific**
 
-### Downloading the kernel source
+### Downloading the kernel source <a name="download"/>
 The first task is to find and download the correct kernel source for your distribution and version. For this I will show you examples with the Ubuntu kernel. You can read Ubuntu's fancy guide for downloading source [here](https://wiki.ubuntu.com/Kernel/Dev/KernelGitGuide).
 
 But here is the TL;DR version
@@ -63,7 +64,7 @@ $git clone http://kernel.ubuntu.com/git-repos/ubuntu/ubuntu-xenial.git
 ```
 This will be a lot slower and you will not be able to set the history depth, therefore downloading far more data.
 
-### Choosing the correct kernel release
+### Choosing the correct kernel release <a name="release"/>
 Once the repository has finished cloning, we will need to checkout the correct kernel release. To complete this task run `uname -r` on the target machine.
 ```
 $uname -r
@@ -86,7 +87,7 @@ Following our Ubuntu guide you would run something like the following
 git checkout Ubuntu-lts-4.10.0-9.11_16.04.2
 ```
 
-### Using an old kernel config
+### Using an old kernel config <a name="config"/>
 In order to build an external modules that will fit target running kernel, we need to know how your kernel was built. The kernel build process stores this information in a config file, storing that in `/boot/config-*`.
 Copy the correct config file to your kernel working directory and then rename it to `.config`. In our Ubuntu example the correct config file is located/called
 ```
@@ -109,7 +110,7 @@ scripts/kconfig/conf  --olddefconfig Kconfig
 ```
 This make function will use the old kernel config and substitute the default values for options that differ in your kernel.
 
-### Setting the correct version
+### Setting the correct version <a name="versioncorrect"/>
 This is the most important part of the entire process. If the version does not match the running kernel, your module will most likely fail to install. This is due to a kernel safety measure, enabled by default, to prevent incompatible modules from loading.
 Once the config completes, we need to make sure that all the versions match before we continue. Run the following make function
 ```
@@ -158,7 +159,7 @@ $ make kernelrelease
 4.10.0-38-generic
 ```
 
-### Prepare the source and compile
+### Prepare the source and compile <a name="compile"/>
 Now run 
 ```
 $ make modules_prepare
@@ -174,8 +175,8 @@ make -C /home/kd8bny/ubuntu-xenial KVER=4.10.0-38-generic M=$(pwd)
 
 And there you have it! A successfully compiled **external** kernel module. Now feel free to load this into the running kernel on your target machine.
 
-## OS specific resources
-### CentOS
+## OS specific resources <a name="resources"/>
+### CentOS <a name="centos"/>
 CentOS and RHEL package source a little differently. The source is packaged as an RPM. This is a semi-helpful [link](https://wiki.centos.org/HowTos/I_need_the_Kernel_Source).
 The source is located [here](http://vault.centos.org). Browse to the following location and download.
 ```
@@ -184,16 +185,16 @@ http://vault.centos.org/< cent version >/os/Source/SPackages/kernel-3.10.0-123.e
 
  Once you have downloaded the RPM extract it using `tar` or some other file archiving tool. Once extracted you will see another archive dubbed `linux-<version>`. This is your source, extract it. You can use the config files already found in this source. Continue as stated in the guide, ignoring the use of `git`. 
 
-### Fedora
+### Fedora <a name="fedora"/>
 Fedora keeps kernel source off the main linux git tree. Clone it here
 ```
 git://git.kernel.org/pub/scm/linux/kernel/git/jwboyer/fedora.git
 ```
 Follow the same process in the guide.
 
-### RHEL
+### RHEL <a name="rhel"/>
 Follow the centOS section, as this is where the source is located for non-subscribers. If you are a subscriber, you can download the source from Red Hat.
 
-### Ubuntu
+### Ubuntu <a name="ubuntu"/>
 Follow as shown in guide.
 [kernel source](http://kernel.ubuntu.com/git/)
