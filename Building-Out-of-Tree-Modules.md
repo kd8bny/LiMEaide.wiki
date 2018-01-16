@@ -9,10 +9,10 @@
   + [Setting the correct version](#versioncorrect)
   + [Prepare the source and compile](#compile)
 + [OS specific resources](#resources)
-  + [CentOS](#CentOS) 
-  + [Fedora](#Fedora) 
-  + [RHEL](#RHEL) 
-  + [Ubuntu](#Ubuntu) 
+  + [CentOS](#centos) 
+  + [Fedora](#fedora) 
+  + [RHEL](#rhel) 
+  + [Ubuntu](#ubuntu) 
 
 ## Introduction <a name="intro"/>
 There may come time in life when one would find benefit in compiling kernel modules outside of the running kernel. This is known as compiling **external** or **out of tree** modules. In the case of `LiME`, compiling outside of the running kernel is a more forensically sound and secure method, as the kernel object is not compiled on the target system. Since there is no need to compile on the target systems, Admin's do not have to alter the production systems to include gcc, linux kernel headers, among other development tools. [This link](https://www.kernel.org/doc/Documentation/kbuild/modules.txt) includes the kernel documentation on how to build an external kernel module.
