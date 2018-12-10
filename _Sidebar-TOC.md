@@ -6,6 +6,8 @@ Table of Contents
 
 [Options](https://github.com/kd8bny/LiMEaide/wiki/Options)
 
+[Options V2](https://github.com/kd8bny/LiMEaide/wiki/OptionsV2)
+
 [Running](https://github.com/kd8bny/LiMEaide/wiki/Running)
 
 [Host Specifics](https://github.com/kd8bny/LiMEaide/wiki/Host-Specifics)
