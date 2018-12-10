@@ -6,7 +6,7 @@ Table of Contents
 
 [Options](https://github.com/kd8bny/LiMEaide/wiki/Options)
 
-[Options V2](https://github.com/kd8bny/LiMEaide/wiki/OptionsV2)
+[Options V2](https://github.com/kd8bny/LiMEaide/wiki/Options-V2)
 
 [Running](https://github.com/kd8bny/LiMEaide/wiki/Running)
 
