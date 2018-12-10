@@ -6,8 +6,6 @@ Table of Contents
 
 [Options](https://github.com/kd8bny/LiMEaide/wiki/Options)
 
-[Options V2](https://github.com/kd8bny/LiMEaide/wiki/Options-V2)
-
 [Running](https://github.com/kd8bny/LiMEaide/wiki/Running)
 
 [Host Specifics](https://github.com/kd8bny/LiMEaide/wiki/Host-Specifics)
@@ -19,3 +17,9 @@ Table of Contents
 [Compiling External Modules](https://github.com/kd8bny/LiMEaide/wiki/Building-Out-of-Tree-Modules)
 
 [FAQ](https://github.com/kd8bny/LiMEaide/wiki/FAQ)
+
+# Version 2 (Unreleased)
+
+[About](https://github.com/kd8bny/LiMEaide/wiki)
+
+[Options V2](https://github.com/kd8bny/LiMEaide/wiki/Options-V2)
