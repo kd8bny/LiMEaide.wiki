@@ -25,3 +25,5 @@ Table of Contents
 [Options V2](https://github.com/kd8bny/LiMEaide/wiki/Options-V2)
 
 [Running V2](https://github.com/kd8bny/LiMEaide/wiki/Running-V2)
+
+[The Config File V2](https://github.com/kd8bny/LiMEaide/wiki/The-Config-File-V2)
