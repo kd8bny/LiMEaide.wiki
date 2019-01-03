@@ -23,3 +23,5 @@ Table of Contents
 [About](https://github.com/kd8bny/LiMEaide/wiki)
 
 [Options V2](https://github.com/kd8bny/LiMEaide/wiki/Options-V2)
+
+[Running V2](https://github.com/kd8bny/LiMEaide/wiki/Running-V2)
