@@ -1,12 +1,15 @@
-## Lets show some basic outputs and what to expect etc
+## Lets show some basic outputs and what to expect when running the application
 
 ### What to expect
-- An output directory with the date and time *in LiMEaide/output/*
-- A RAM dump with specified name *default:dump.bin*
-- A Volatility profile *\<kernel version\>.zip*
+An output directory will be created with the address, date, and time in *LiMEaide/output/< dir >*. 
+- A memory image with specified name *default:dump.lime* in the output directory.
+- A text file containing the hash of the memory image *default:dump.lime.sha1* in the output directory.
+- A Volatility profile *\<kernel version\>.zip* will be transferred to volatility unless opted out.
+-- A copy of the profile will be located in *LiMEaide/profiles/*
+- A LiME kernel object *<kernel version\.ko* will be located in *LiMEaide/profiles/* for reuse
 
 ### Example output
-In the following example we connect to *192.168.234.130* with the *user* account. *user* only has sudo privileges.
+In the following example we connect to a remote client with the *user* account. *user* only has sudo privileges.
 ```
 kd8bny@dunkelweizen > python3 limeaide.py -u kd8bny 192.168.14.102
 
