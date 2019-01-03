@@ -5,7 +5,7 @@ An output directory will be created with the address, date, and time in *LiMEaid
 - A memory image with specified name *default:dump.lime* in the output directory.
 - A text file containing the hash of the memory image *default:dump.lime.sha1* in the output directory.
 - A Volatility profile *\<kernel version\>.zip* will be transferred to volatility unless opted out.
--- A copy of the profile will be located in *LiMEaide/profiles/*
+- A copy of the profile will be located in *LiMEaide/profiles/*
 - A LiME kernel object *<kernel version\.ko* will be located in *LiMEaide/profiles/* for reuse
 
 ### Example output
