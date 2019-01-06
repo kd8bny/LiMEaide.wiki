@@ -4,6 +4,8 @@ Table of Contents
 
 [Installing](https://github.com/kd8bny/LiMEaide/wiki/Installing)
 
+# Version 1.x
+
 [Options](https://github.com/kd8bny/LiMEaide/wiki/Options)
 
 [Running](https://github.com/kd8bny/LiMEaide/wiki/Running)
@@ -14,7 +16,7 @@ Table of Contents
 
 [The Config File](https://github.com/kd8bny/LiMEaide/wiki/The-Config-File)
 
-# Version 2 (Unreleased)
+# Version 2.x (Unreleased)
 
 [About](https://github.com/kd8bny/LiMEaide/wiki)
 
@@ -23,6 +25,8 @@ Table of Contents
 [Running V2](https://github.com/kd8bny/LiMEaide/wiki/Running-V2)
 
 [The Config File V2](https://github.com/kd8bny/LiMEaide/wiki/The-Config-File-V2)
+
+# More Info
 
 [Compiling External Modules](https://github.com/kd8bny/LiMEaide/wiki/Building-Out-of-Tree-Modules)
 
