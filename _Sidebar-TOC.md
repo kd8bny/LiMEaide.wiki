@@ -14,10 +14,6 @@ Table of Contents
 
 [The Config File](https://github.com/kd8bny/LiMEaide/wiki/The-Config-File)
 
-[Compiling External Modules](https://github.com/kd8bny/LiMEaide/wiki/Building-Out-of-Tree-Modules)
-
-[FAQ](https://github.com/kd8bny/LiMEaide/wiki/FAQ)
-
 # Version 2 (Unreleased)
 
 [About](https://github.com/kd8bny/LiMEaide/wiki)
@@ -27,3 +23,7 @@ Table of Contents
 [Running V2](https://github.com/kd8bny/LiMEaide/wiki/Running-V2)
 
 [The Config File V2](https://github.com/kd8bny/LiMEaide/wiki/The-Config-File-V2)
+
+[Compiling External Modules](https://github.com/kd8bny/LiMEaide/wiki/Building-Out-of-Tree-Modules)
+
+[FAQ](https://github.com/kd8bny/LiMEaide/wiki/FAQ)
