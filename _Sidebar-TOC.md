@@ -16,7 +16,7 @@ Table of Contents
 
 [The Config File](https://github.com/kd8bny/LiMEaide/wiki/The-Config-File)
 
-# Version 2.x (Unreleased)
+# Version 2.x
 
 [About](https://github.com/kd8bny/LiMEaide/wiki)
 
